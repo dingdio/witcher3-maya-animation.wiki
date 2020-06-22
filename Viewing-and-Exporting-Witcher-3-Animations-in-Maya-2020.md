@@ -9,6 +9,7 @@ The important thing is you have this "Witcher Name" in the extra attributes of t
 
 "lambert_anim_skel" group is the most important thing here. It is the 94 bone "man_base" skeleton that drives everything and what you target all animations too. Lambert also has a humanIK setup for easy retargeting of motion capture and an IK control rig.
 ![](https://i.imgur.com/KM1cfrR.jpg)
+[Retarget Video Cloud FF7](https://streamable.com/0sqehq)
 
 ### Load an animation to the actor
 Click File->Import w2anims.json. Select an animation set that was exported from Wolven-kit.
