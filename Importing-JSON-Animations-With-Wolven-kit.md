@@ -25,3 +25,6 @@ You can make the animation play as an attack animation by replacing values in sw
 
 To actually have good combat animations you need a CLineMotionExtraction2 component and various animation events. The CLineMotionExtraction2 is an array of frames that describe the location the entity will be at during the animation. The motion is extracted from the "trajectory" bone.
 I've included an example attack called "seph_B_AtkSenkou02" in the sample Wolven-kit project. The serialization of animation events from json files has not been fully tested yet so be sure to check them inside Wolven-kit. Of course you can use Wolven-kit to add these events too.
+
+Result:
+[Sephiroth Attack](https://streamable.com/npcuvr)
