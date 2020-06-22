@@ -1,6 +1,6 @@
 ### Load tools and import actor reference
 Install the Witcher 3 Tools and add them to your Maya Shelf. Click File->Create Reference... using the Maya menu. Load lambert.mb character. This can be downloaded from the mega folder inside the "entity" subfolder:
-- [Mega folder](https://mega.nz/folder/EyZjkawT#rmXWyanHjtX8r3X_GEyIwg)
+- [Mega Folder](https://mega.nz/folder/KMBHBQzZ#aLQCsUk0OZ50QSCJzWeuIw)
 
 This character was created using the entity importer part of the tools. This uses "w2ent.json" files. Importing characters with all their face poses can take about a minute so it's best to save the character as a Maya scene file once you import it once. A tutorial for the w2ent files will be created once it's developed more.
 
