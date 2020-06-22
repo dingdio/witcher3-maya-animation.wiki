@@ -1,9 +1,9 @@
 ### Download Necessary Files
 As the tools are still being developed you must use this custom version of Wolven-kit:
-<MEGA LINK>
+[Mega Folder](https://mega.nz/folder/KMBHBQzZ#aLQCsUk0OZ50QSCJzWeuIw)
 
 Download the example wolven-kit project:
-<MEGA LINK>
+[Mega Folder](https://mega.nz/folder/KMBHBQzZ#aLQCsUk0OZ50QSCJzWeuIw)
 
 ### Adding AnimationSet to game
 Add your new exported json animations to a folder as part of DLC.
