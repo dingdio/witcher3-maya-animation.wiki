@@ -14,7 +14,7 @@ The important thing is you have this "Witcher Name" in the extra attributes of t
 ### Load an animation to the actor
 Click File->Import w2anims.json. Select an animation set that was exported from Wolven-kit.
 
-[Full Cutscene in Maya](https://streamable.com/g9qhg1)
+[Full Cutscene in Maya](https://github.com/dingdio/witcher3-maya-animation/assets/4729750/cb79fe05-ef84-461a-ad61-eb230ef21dc2)
 
 ![](https://i.imgur.com/uCfAMdx.jpg)
 Got to the "Animation Set" to load animations exported from the game.
