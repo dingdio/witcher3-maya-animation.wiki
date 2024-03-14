@@ -17,8 +17,8 @@ For the player that is the player.w2ent file. Check the "npc_entities" in Wolven
 Look at the this screenshot to see what needs to be added:
 ![](https://i.imgur.com/hmpGpq7.jpg)
 
-Have the Witcher 3 Debug Console enabled. (Add "DBGConsoleOn=true" to bin/config/base/general.ini before you start the game.)
-One in the game you can now open the console and type "forceanim("my_new_anim")" and the animation will play on Geralt.
+Have the Witcher 3 Debug Console enabled. (Add "DBGConsoleOn=true" to bin/config/base/general.ini before you start the game.) and download Debug console extensions https://www.nexusmods.com/witcher3/mods/601
+Once in the game you can now open the console and type "forceanim("my_new_anim")" and the animation will play on Geralt.
 
 ### Editing SwordCombat script
 You can make the animation play as an attack animation by replacing values in swordcombat.ws
